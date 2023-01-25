@@ -4,7 +4,7 @@ A Business Requirements Specification (BRS) is a document that outlines the func
 
 # Reading Notes
 
-## ## SWEBOKwiki [Business or Mission AnalysisLinks to an external site.](https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
+## ## SWEBOKwiki [Business or Mission Analysis ](https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
 ## ## 29148-2018 6.2 Business or mission analysis process
 ## ## 29148-2018 8.2.2 BRS example outline
 ## ## 29148-2018 9.3 Business requirements specification (BRS) content
