@@ -340,7 +340,7 @@ Figure 3: Amtrak Seating Reservation System Architecture
 
 ## c) List of Tables:
 Table 1: Business Goals and Objectives
-Table 2: Functional Requirements
+\n Table 2: Functional Requirements
 Table 3: Non-Functional Requirements
 Table 4: Hardware and Software Requirements
 Table 5: System Verification and Validation Plan
