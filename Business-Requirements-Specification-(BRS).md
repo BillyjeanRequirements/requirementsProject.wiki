@@ -323,14 +323,23 @@ TSA: Transportation Security Administration - is a component of the Department o
 # 9.2.2 Front Matter:
 ## a) Table of Contents
 I. Introduction
+
 II. Business Goals and Objectives
+
 III. System Overview
+
 IV. System Requirements
+
 V. System Design
+
 VI. System Verification and Validation
+
 VII. System Deployment
+
 VIII. System Support
+
 IX. Project Constraints
+
 X. Appendix
 
 ## b) List of Figures:
@@ -340,7 +349,7 @@ Figure 3: Amtrak Seating Reservation System Architecture
 
 ## c) List of Tables:
 Table 1: Business Goals and Objectives
-\n Table 2: Functional Requirements
+Table 2: Functional Requirements
 Table 3: Non-Functional Requirements
 Table 4: Hardware and Software Requirements
 Table 5: System Verification and Validation Plan
