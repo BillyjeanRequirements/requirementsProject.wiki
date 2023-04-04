@@ -344,7 +344,9 @@ X. Appendix
 
 ## b) List of Figures:
 Figure 1: Amtrak's Organizational Structure
+
 Figure 2: Seating Reservation System Process Flow
+
 Figure 3: Amtrak Seating Reservation System Architecture
 
 ## c) List of Tables:
@@ -366,7 +368,7 @@ Table 7: Support Plan
 There are no definitions in this document that require special meaning beyond normal dictionary definitions.
 
 # 9.2.4 References:
- ##a) List of documents referenced elsewhere:
+ ## a) List of documents referenced elsewhere:
 
 Americans with Disabilities Act (ADA)
 
