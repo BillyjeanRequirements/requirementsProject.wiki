@@ -349,11 +349,17 @@ Figure 3: Amtrak Seating Reservation System Architecture
 
 ## c) List of Tables:
 Table 1: Business Goals and Objectives
+
 Table 2: Functional Requirements
+
 Table 3: Non-Functional Requirements
+
 Table 4: Hardware and Software Requirements
+
 Table 5: System Verification and Validation Plan
+
 Table 6: Deployment Plan
+
 Table 7: Support Plan
 
 # 9.2.3 Definitions:
@@ -363,36 +369,60 @@ There are no definitions in this document that require special meaning beyond no
  ##a) List of documents referenced elsewhere:
 
 Americans with Disabilities Act (ADA)
+
 Occupational Safety & Health Administration (OSHA)
+
 Transportation Security Administration (TSA)
+
 Service Standards: Manual for Train Service and Onboard Service Employee
+
 Data Protection and Privacy Laws and Regulations
+
 Consumer Rights Laws and Regulations
+
 ## b) Document identification:
 
 Americans with Disabilities Act (ADA): Public Law 101-336 (1990)
+
 Occupational Safety & Health Administration (OSHA): United States Department of Labor
+
 Transportation Security Administration (TSA): United States Department of Homeland Security
+
 Service Standards: Manual for Train Service and Onboard Service Employee: Amtrak
+
 Data Protection and Privacy Laws and Regulations: Various, depending on jurisdiction
+
 Consumer Rights Laws and Regulations: Various, depending on jurisdiction
+
 ## c) Sources:
 
 Americans with Disabilities Act (ADA): [www.ada.gov](http://www.ada.gov/)
+
 Occupational Safety & Health Administration (OSHA): [www.osha.gov](http://www.osha.gov/)
+
 Transportation Security Administration (TSA): [www.tsa.gov](http://www.tsa.gov/)
+
 Service Standards: Manual for Train Service and Onboard Service Employee: Amtrak employee resource
+
 Data Protection and Privacy Laws and Regulations: Dependent on jurisdiction
+
 Consumer Rights Laws and Regulations: Dependent on jurisdiction
 
 # 9.2.5 Acronyms and Abbreviations:
 CSQS: Customer Service Quality Supervisor
+
 EIC: Employee in Charge
+
 eMD: eTicketing Mobile Device
+
 LSA: Lead Service Attendant
+
 OSHA: Occupational Safety & Health Administration
+
 OSA: Operations Service Advisory
+
 TA: Train Attendant
+
 TSA: Transportation Security Administration
 
 Usage Scenarios:
