@@ -1,10 +1,5 @@
 
 
-
-![Screenshot 2023-04-06 163419](https://user-images.githubusercontent.com/81057927/230491442-576d034c-8a91-4f21-a7af-c56661a1a1a3.png)
-
-
-
 ![Sign up](https://user-images.githubusercontent.com/81057927/230491457-6666184d-ee37-419e-a886-773d0cbc07dc.png)
 
 
