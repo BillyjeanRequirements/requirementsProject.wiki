@@ -1,3 +1,9 @@
+
+![Tree](https://user-images.githubusercontent.com/81057927/230757975-ac373443-bbc6-4f9e-9bd5-5f08627c766a.png)
+
+
+
+
 The fidelity wireframes provided are mid wireframes, which are used to outline the basic structure and layout of a user interface. The wireframes show the different screens that users will interact with, and how they will navigate through the system. They are useful in planning the user experience and testing the basic functionality of the system before more detailed design work is done. These wireframes help stakeholders and developers to visualize the overall flow and layout of the system and ensure that everyone is on the same page. By creating mid wireframes early in the design process, designers and developers can still make changes and iterate on ideas without investing too much time or resources but they still know exactly how the UI of the project should be presented.
 
 To create these wireframes, I first identified the key features and functionality of the system based on the requirements and use cases. I then sketched out the basic layout and structure of each screen using a combination of boxes, lines, and labels. I focused on creating a clear and intuitive flow for the user, with minimal distractions or unnecessary steps. I also made sure to label each screen and button to ensure clarity and ease of understanding. Once the initial wireframes were completed, I reviewed them with stakeholders and made adjustments based on their feedback. This iterative process allowed us to refine the wireframes and ensure that the system met the needs of all stakeholders.
