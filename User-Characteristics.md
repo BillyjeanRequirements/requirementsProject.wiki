@@ -21,7 +21,7 @@ For passengers, there may be a wide range of educational levels, from individual
 For employees, there will be a range of technical expertise depending on their role within Amtrak. For example, employees working in the IT department will likely have a high level of technical expertise, while employees working in customer service or other non-technical roles may have limited experience with technology. Therefore, the software should be designed with a user-friendly interface and training should be provided to ensure that all employees are able to use the software effectively. It is also important to consider any disabilities or limitations that employees may have, such as vision or hearing impairments, and ensure that the software is accessible to all employees.
 
 ## Elicitation Plan
-For our project, we will employ several techniques for requirements elicitation. First, we will conduct interviews with multiple stakeholders, including passengers, employees, and management. We will ask them about their needs, preferences, and pain points regarding the ticketing and reservation system. Some sample questions we may ask include:
+For my project, we will employ several techniques for requirements elicitation. First, I will conduct interviews with multiple stakeholders, including passengers, employees, and management. I will ask them about their needs, preferences, and pain points regarding the ticketing and reservation system. Some sample questions we may ask include:
 
 What features do you currently use or would like to use in a ticketing and reservation system?
 What difficulties have you experienced with the current ticketing and reservation system?
@@ -31,11 +31,11 @@ How frequently do you use the ticketing and reservation system?
 What are the most important factors for you when choosing a transportation provider?
 Second, we will create prototypes using tools such as Figma or Adobe XD to elicit requirements. We will use these prototypes to demonstrate various features and workflows of the new system and gather feedback from stakeholders. We will iterate on the prototypes based on the feedback we receive to refine the requirements.
 
-Lastly, we will use user stories to capture requirements from the perspective of different types of users, such as passengers, conductors, and customer service representatives. We will gather and document user stories using techniques such as brainstorming sessions and workshops with stakeholders. Some example user stories may include:
+Lastly, I will use user stories to capture requirements from the perspective of different types of users, such as passengers, conductors, and customer service representatives. I will gather and document user stories using techniques such as brainstorming sessions and workshops with stakeholders. Some example user stories may include:
 
 As a passenger, I want to be able to easily view the train schedules and availability of seats.
 As a conductor, I want to be able to quickly and easily scan passengers' tickets and verify their reservations.
 As a customer service representative, I want to be able to access and modify passenger reservations to help them with any issues or changes.
-Overall, these techniques will help us gather requirements from a variety of stakeholders and ensure that the new ticketing and reservation system meets their needs and expectations.
+Overall, these techniques will help mw gather requirements from a variety of stakeholders and ensure that the new ticketing and reservation system meets their needs and expectations.
 
 
