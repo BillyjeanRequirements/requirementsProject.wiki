@@ -42,8 +42,11 @@ we receive to refine the requirements.
 Lastly, I will use user stories to capture requirements from the perspective of different types of users, such as passengers, conductors, and customer service representatives. I will gather and document user stories using techniques such as brainstorming sessions and workshops with stakeholders. Some example user stories may include:
 
 As a passenger, I want to be able to easily view the train schedules and availability of seats.
+
 As a conductor, I want to be able to quickly and easily scan passengers' tickets and verify their reservations.
+
 As a customer service representative, I want to be able to access and modify passenger reservations to help them with any issues or changes.
+
 Overall, these techniques will help mw gather requirements from a variety of stakeholders and ensure that the new ticketing and reservation system meets their needs and expectations.
 
 
