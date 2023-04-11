@@ -47,6 +47,6 @@ As a conductor, I want to be able to quickly and easily scan passengers' tickets
 
 As a customer service representative, I want to be able to access and modify passenger reservations to help them with any issues or changes.
 
-Overall, these techniques will help mw gather requirements from a variety of stakeholders and ensure that the new ticketing and reservation system meets their needs and expectations.
+Overall, these techniques will help me gather requirements from a variety of stakeholders and ensure that the new ticketing and reservation system meets their needs and expectations.
 
 
