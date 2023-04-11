@@ -24,12 +24,20 @@ For employees, there will be a range of technical expertise depending on their r
 For my project, Iwill employ several techniques for requirements elicitation. First, I will conduct interviews with multiple stakeholders, including passengers, employees, and management. I will ask them about their needs, preferences, and pain points regarding the ticketing and reservation system. Some sample questions we may ask include:
 
 What features do you currently use or would like to use in a ticketing and reservation system?
+
 What difficulties have you experienced with the current ticketing and reservation system?
+
 How do you currently make reservations and purchase tickets?
+
 What improvements would you like to see in the new system?
+
 How frequently do you use the ticketing and reservation system?
+
 What are the most important factors for you when choosing a transportation provider?
-Second, we will create prototypes using tools such as Figma or Adobe XD to elicit requirements. We will use these prototypes to demonstrate various features and workflows of the new system and gather feedback from stakeholders. We will iterate on the prototypes based on the feedback we receive to refine the requirements.
+
+Second, we will create prototypes using tools such as Figma or Adobe XD to elicit requirements. We will use these prototypes to demonstrate 
+various features and workflows of the new system and gather feedback from stakeholders. We will iterate on the prototypes based on the feedback 
+we receive to refine the requirements.
 
 Lastly, I will use user stories to capture requirements from the perspective of different types of users, such as passengers, conductors, and customer service representatives. I will gather and document user stories using techniques such as brainstorming sessions and workshops with stakeholders. Some example user stories may include:
 
