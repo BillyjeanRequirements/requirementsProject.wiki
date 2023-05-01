@@ -97,26 +97,45 @@ Functional Requirements:
 Functional Requirements:
 
 FR-1: The system should allow users to search for train schedules 
-FR-2: The system should allow users to book a train ticket 
+
+FR-2: The system should allow users to book a train ticket
+ 
 FR-3: The system should allow users to select preferred seats 
+
 FR-4: The system should allow users to apply discounts and promotions 
+
 FR-5: The system should calculate and display the total fare 
+
 FR-6: The system should process payments 
+
 FR-7: The system should issue a digital ticket 
+
 FR-8: The system should send a confirmation email 
+
 FR-9: The system should allow users to cancel a ticket 
+
 FR-10: The system should process refunds 
+
 FR-11: The system should update seat availability after booking/cancellation 
+
 FR-12: The system should allow users to view booking history 
+
 FR-13: The system should allow users to create and manage user accounts 
+
 FR-14: The system should allow customer support staff to manage inquiries 
+
 FR-15: The system should generate management reports 
+
 Non-Functional Requirements:
 
 NFR-1: The system should have a fast response time for search and booking operations 
+
 NFR-2: The system should be available and reliable 
+
 NFR-3: The system should be scalable to handle a large number of users 
+
 NFR-4: The system should have a user-friendly interface 
+
 NFR-5: The system should ensure data security and privacy  
 
 ## 3.1 Functions
