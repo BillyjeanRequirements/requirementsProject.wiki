@@ -291,6 +291,8 @@ User preferences and behavior: The ATBS is designed based on assumptions about u
 Market and industry trends: The ATBS may need to adapt to emerging market and industry trends, such as increased demand for contactless ticketing, personalized travel experiences, or enhanced security measures. These trends could influence the requirements in the SRS and necessitate updates to the system.
 
 ## 5.2 Acronyms and abbreviations
+ATBS: Amtrak Ticket Booking System
+
 CSQS: Customer Service Quality Supervisor
 
 EIC: Employee in Charge
