@@ -427,40 +427,6 @@ TA: Train Attendant
 
 TSA: Transportation Security Administration
 
-Usage Scenarios:
-
-* Passengers can access the Amtrak website and select their origin, destination, and travel date to view the available trains and seat options. They can then select their desired seats and complete their reservations through the website.
-* Amtrak customer service representatives can access the system to assist passengers with any issues related to their reservations, including selecting seats, changing reservations, and issuing refunds.
-* Train attendants can access the system to view passenger reservations and assign seats manually in case of any unexpected system disruptions or changes in passenger requirements.
-* IT support staff can access the system to perform maintenance tasks, including updating the software, monitoring the system's performance, and addressing any technical issues.
-
-Principal Domain Entities:
-
-* Passenger - A person who books a seat on an Amtrak train and travels between two destinations.
-* Customer service representative - An Amtrak employee responsible for assisting passengers with any issues related to their reservations.
-* Train attendant - An Amtrak employee responsible for providing onboard services and maintaining order on the train.
-* IT support staff - Amtrak employees responsible for maintaining and updating the system's software and hardware.
-Workflows:
-
-Passenger workflow:
-* Access the Amtrak website and enter origin, destination, and travel date
-* Select a train and view available seat options
-* Select desired seats and complete reservation
-* Receive confirmation and ticket via email
-* Customer service representative workflow:
-* Access the Amtrak system and view passenger reservations
-* Assist passengers with any issues related to their reservations, including selecting seats, changing reservations, and issuing refunds
-* Update passenger reservations as needed and communicate changes to passengers
-* Train attendant workflow:
-* Access the Amtrak system and view passenger reservations
-* Assign seats manually in case of any unexpected system disruptions or changes in passenger requirements
-* Update passenger reservations as needed and communicate changes to passengers
-
-IT support staff workflow:
-* Monitor the system's performance and address any technical issues
-* Update the system's software and hardware as needed
-* Maintain system backups and perform regular system checks.
-
 
 [WireFrame.pdf](https://github.com/BillyjeanRequirements/requirementsProject/files/11177514/WireFrame.pdf)
 
