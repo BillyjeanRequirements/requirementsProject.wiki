@@ -173,3 +173,168 @@ c) Amount and type of information to be handled: The system should manage passen
 Dynamic numerical requirements:
 
 The system should process 95% of transactions in less than 1 second under normal workload conditions. During peak workload conditions, 90% of transactions should be processed in less than 3 seconds.
+
+## 3.3 Usability Requirements
+
+Usability requirements for the ATBS include:
+
+a) Effectiveness: 95% of users should be able to complete the ticket booking process without assistance within 10 minutes.
+
+b) Efficiency: The system should minimize the number of steps and user input required to complete a booking, reducing the average time spent on the process.
+
+c) Satisfaction: User satisfaction should be at least 85%, as measured by post-booking user surveys.
+
+## 3.4 Interface requirements
+
+User interface elements for the ATBS include:
+
+a) Name of item: Train Search 
+
+b) Description of purpose: Allows users to input travel details, such as origin, destination, and travel dates, to find available trains and later see and select any seat availability.
+
+c) Source of input: User input
+
+d) Valid range, accuracy, and/or tolerance: Travel dates should be within a valid range (i.e., not in the past), and locations should be valid Amtrak stations.
+
+e) Units of measure: Dates, locations, and passenger information (e.g., name, age)
+
+f) Timing: User-driven, as they input information
+
+g) Relationships to other inputs/outputs: The search form is related to search results and ticket booking.
+
+h) Screen formats/organization: The search form should be easy to understand and navigate, with clear input fields and buttons.
+
+i) Window formats/organization: Search results should be displayed in a well-organized format, with filters and sorting options for users to narrow down their options.
+
+j) Data formats: User input, such as dates and locations, should be stored and processed in standardized formats.
+
+k) Command formats: Not applicable
+
+l) End messages: Confirmation messages after successful ticket booking, and error messages for invalid inputs or unsuccessful transactions.
+
+## 3.5 Logical database requirements
+
+The ATBS database should store:
+
+a) Types of information: Passenger details, ticket bookings, train schedules, and fare information
+
+b) Frequency of use: Frequently accessed and updated as users interact with the system
+
+c) Accessing capabilities: The system should allow authorized users to access and modify relevant data
+
+d) Data entities and relationships: Entities include passengers, tickets, trains, and fares, with relationships defined between them
+
+e) Integrity constraints: Ensure data consistency and prevent data corruption
+
+f) Data retention requirements: Retain booking data for a defined period (e.g., 5 years)
+
+## 3.6 Design constraints
+
+Design constraints for the ATBS include:
+
+a) Compliance with applicable data protection and privacy regulations
+
+b) Compatibility with commonly used web browsers and devices
+
+c) Accessibility requirements for users with disabilities
+
+## 3.7 Software system attributes
+
+a) Reliability: The ATBS should have a minimum uptime of 99.5%
+
+b) Availability: The system should support checkpoint, recovery, and restart mechanisms to maintain availability
+
+c) Security: The ATBS should employ encryption, access controls, and logging to protect user data and prevent unauthorized access
+
+d) Maintainability: The system should be modular, with well-defined interfaces and low complexity for ease of maintenance
+
+e) Portability: The ATBS should be designed to be compatible with different platforms and devices, using standardized technologies
+
+## 3.8 Supporting information
+The ATBS aims to address several problems currently faced by Amtrak passengers and the ticket booking process:
+
+Lack of seat selection during booking: Passengers currently cannot choose their preferred seats while booking a ticket, leading to dissatisfaction and inconvenience. The ATBS will allow passengers to select their preferred seats during the booking process, providing a more personalized and comfortable travel experience.
+
+Inefficient booking process: The existing ticket booking process may involve multiple steps and require redundant input from users, making it time-consuming and error-prone. The ATBS will streamline the process, reducing the number of steps and user input required, resulting in a more efficient and user-friendly experience.
+
+Limited accessibility and user experience: The current system may not cater to users with disabilities or provide an optimal user experience across various devices and platforms. The ATBS will incorporate accessibility features and responsive design to accommodate a wider range of users and improve overall user satisfaction.
+
+# 4. Verification
+Verification approaches for the ATBS include:
+
+a) Code reviews and inspections
+
+b) Unit and integration testing
+
+c) Performance testing
+
+d) Usability testing
+
+e) Security testing
+
+# 5. Appendices 
+
+## 5.1 Assumptions and dependencies
+
+Some factors that can affect the requirements stated in the SRS:
+
+Availability of third-party APIs: The ATBS may rely on third-party APIs for certain functionalities, such as real-time train schedules, fare information, or payment processing. Changes to these APIs, their availability, or terms of use may require updates to the SRS and affect the system's requirements.
+
+Hardware and software compatibility: The ATBS may be designed to work on specific hardware and software platforms, including web browsers, mobile operating systems, and server infrastructure. Changes in these platforms, such as software updates or discontinuation of support, could affect the requirements in the SRS.
+
+Regulatory and compliance requirements: The ATBS may be subject to various regulations and compliance requirements, such as data privacy laws or accessibility standards. Changes to these requirements could lead to updates in the SRS to ensure ongoing compliance.
+
+Integration with existing systems: The ATBS might need to integrate with Amtrak's existing systems, such as reservation or customer management systems. Changes to these existing systems or their interfaces could affect the requirements in the SRS.
+
+User preferences and behavior: The ATBS is designed based on assumptions about user preferences and behavior. Changes in user behavior or expectations, such as the adoption of new technologies or shifting user preferences, could require updates to the SRS to better accommodate users' needs.
+
+Market and industry trends: The ATBS may need to adapt to emerging market and industry trends, such as increased demand for contactless ticketing, personalized travel experiences, or enhanced security measures. These trends could influence the requirements in the SRS and necessitate updates to the system.
+
+## 5.2 Acronyms and abbreviations
+CSQS: Customer Service Quality Supervisor
+
+EIC: Employee in Charge
+
+eMD: eTicketing Mobile Device
+
+LSA: Lead Service Attendant
+
+OSHA: Occupational Safety & Health Administration
+
+OSA: Operations Service Advisory
+
+TA: Train Attendant
+
+TSA: Transportation Security Administration
+
+Usage Scenarios:
+
+Passengers can access the Amtrak website and select their origin, destination, and travel date to view the available trains and seat options. They can then select their desired seats and complete their reservations through the website.
+Amtrak customer service representatives can access the system to assist passengers with any issues related to their reservations, including selecting seats, changing reservations, and issuing refunds.
+Train attendants can access the system to view passenger reservations and assign seats manually in case of any unexpected system disruptions or changes in passenger requirements.
+IT support staff can access the system to perform maintenance tasks, including updating the software, monitoring the system's performance, and addressing any technical issues.
+Principal Domain Entities:
+
+Passenger - A person who books a seat on an Amtrak train and travels between two destinations.
+Customer service representative - An Amtrak employee responsible for assisting passengers with any issues related to their reservations.
+Train attendant - An Amtrak employee responsible for providing onboard services and maintaining order on the train.
+IT support staff - Amtrak employees responsible for maintaining and updating the system's software and hardware. Workflows:
+Passenger workflow:
+
+Access the Amtrak website and enter origin, destination, and travel date
+Select a train and view available seat options
+Select desired seats and complete reservation
+Receive confirmation and ticket via email
+Customer service representative workflow:
+Access the Amtrak system and view passenger reservations
+Assist passengers with any issues related to their reservations, including selecting seats, changing reservations, and issuing refunds
+Update passenger reservations as needed and communicate changes to passengers
+Train attendant workflow:
+Access the Amtrak system and view passenger reservations
+Assign seats manually in case of any unexpected system disruptions or changes in passenger requirements
+Update passenger reservations as needed and communicate changes to passengers
+IT support staff workflow:
+
+Monitor the system's performance and address any technical issues
+Update the system's software and hardware as needed
+Maintain system backups and perform regular system checks.
