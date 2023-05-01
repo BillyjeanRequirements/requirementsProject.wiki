@@ -1,6 +1,6 @@
 # 1.	Introduction
 ## 1.1	Purpose
-The purpose of this Software Requirements Specification (SRS) is to define the requirements for the Amtrak Ticket Booking System (ATBS). This document will outline the features, functionalities, and constraints of the system to ensure a seamless ticket booking experience for Amtrak passengers, as well as providing a clear guideline for developers during the software development process.
+The purpose of this Software Requirements Specification (SRS) is to define the requirements for the Amtrak Ticket Booking System (ATBS). This document will outline the features, functionalities, and constraints of the system to ensure a seamless ticket booking experience with the addition of a seat selection for Amtrak passengers, as well as providing a clear guideline for developers during the software development process.
 ## 1.2 Scope	
 a) The software product to be produced is the Amtrak Ticket Booking System (ATBS).
 
