@@ -88,5 +88,69 @@ TA: Train Attendant - assists passengers in either Coach or Sleeping Cars
 
 TSA: Transportation Security Administration - is a component of the Department of Homeland Security and is responsible for security of the nation’s transportation systems
 
+# 2. References
+https://www.amtrak.com/content/dam/projects/dotcom/english/public/documents/corporate/foia/amtrak-service-standards-manual-091321-redacted.pdf
+# 3. Requirements 
+The Amtrak Ticket Booking System (ATBS) software requirements are specified in detail to allow designers and testers to ensure the system satisfies these requirements.
+Functional Requirements:
 
-	
+Functional Requirements:
+
+FR-1: The system should allow users to search for train schedules 
+FR-2: The system should allow users to book a train ticket 
+FR-3: The system should allow users to select preferred seats 
+FR-4: The system should allow users to apply discounts and promotions 
+FR-5: The system should calculate and display the total fare 
+FR-6: The system should process payments 
+FR-7: The system should issue a digital ticket 
+FR-8: The system should send a confirmation email 
+FR-9: The system should allow users to cancel a ticket 
+FR-10: The system should process refunds 
+FR-11: The system should update seat availability after booking/cancellation 
+FR-12: The system should allow users to view booking history 
+FR-13: The system should allow users to create and manage user accounts 
+FR-14: The system should allow customer support staff to manage inquiries 
+FR-15: The system should generate management reports 
+Non-Functional Requirements:
+
+NFR-1: The system should have a fast response time for search and booking operations 
+NFR-2: The system should be available and reliable 
+NFR-3: The system should be scalable to handle a large number of users 
+NFR-4: The system should have a user-friendly interface 
+NFR-5: The system should ensure data security and privacy  
+
+## 3.1 Functions
+The fundamental actions of the ATBS include:
+
+a) Validity checks on the inputs: The system should verify the user input, such as travel dates, passenger details, and payment information.
+
+b) Exact sequence of operations: The system should follow a specific sequence of operations, from selecting the desired train route and seat to processing payment and issuing the ticket.
+
+c) Responses to abnormal situations, including:
+
+Overflow: The system should handle high traffic loads during peak hours and maintain its performance.
+
+Communication facilities: The system should maintain stable communication with other subsystems, such as train scheduling and payment processing systems.
+
+Error handling and recovery: The system should detect and handle errors, informing users and providing recovery options when possible.
+
+d) Effect of parameters: The system should adapt its behavior based on user input, such as seat preferences, travel class, and fare type.
+
+e) Relationship of outputs to inputs, including:
+
+Input/output sequences: The system should display search results based on user input, and the ticket booking process should follow a logical sequence.
+
+Formulas for input to output conversion: The system should calculate the total fare based on the chosen route, travel class, and any applicable discounts.
+
+## 3.2 Performance requirements
+Static numerical requirements:
+
+a) The number of terminals to be supported: The system should support access from various devices, including desktops, laptops, tablets, and smartphones.
+
+b) The number of simultaneous users to be supported: The system should handle at least 10,000 simultaneous users during peak hours.
+
+c) Amount and type of information to be handled: The system should manage passenger information, ticket booking details, train schedules, and fare calculations.
+
+Dynamic numerical requirements:
+
+The system should process 95% of transactions in less than 1 second under normal workload conditions. During peak workload conditions, 90% of transactions should be processed in less than 3 seconds.
