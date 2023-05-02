@@ -15,6 +15,7 @@ The ATBS is a part of the larger Amtrak train management system. It interfaces w
 
 ### 1.3.2 Product functions
 The major functions that the ATBS will perform include:
+
 a) Search for trains: Allow passengers to search for available trains based on their travel preferences, such as origin, destination, date, and time.
 
 b) View schedules: Display train schedules, including departure and arrival times, durations, and layovers, if applicable.
@@ -33,6 +34,7 @@ h) Payment processing: Integrate with a secure payment gateway to process paymen
 
 ### 1.3.3 User characteristics
 The intended users of the Amtrak Ticket Booking System (ATBS) include a wide range of passengers, such as:
+
 a) Frequent travelers: Individuals who travel regularly for business or personal reasons and are familiar with booking systems.
 
 b) Occasional travelers: People who travel infrequently and may have limited experience with booking systems.
@@ -45,6 +47,7 @@ e) International users: Passengers from different cultural and linguistic backgr
 
 ### 1.3.4 Limitations
 The following limitations will impact the development and implementation of the ATBS:
+
 a) Regulatory policies: Compliance with relevant transportation regulations and data protection laws.
 
 b) Hardware limitations: Ensuring compatibility with various devices and screen sizes, including desktops, laptops, tablets, and smartphones.
@@ -161,6 +164,30 @@ Input/output sequences: The system should display search results based on user i
 
 Formulas for input to output conversion: The system should calculate the total fare based on the chosen route, travel class, and any applicable discounts.
 
+ User authentication: The software should allow users to securely register, log in, and manage their account details.
+
+f) Seat availability check: The software should query the seat reservation system to determine available seats on a selected train before allowing users to choose their preferred seats.
+
+g) Seat selection: The software should provide an interactive seat map, allowing users to choose their preferred seats based on availability and other preferences, such as proximity to exits, restrooms, or dining facilities.
+
+h) Reservation updates: The software should support modifying existing reservations, including changes to the travel date, time, or seat selection, subject to availability.
+
+i) Multi-leg journey planning: The software should facilitate planning and booking of multi-leg journeys, allowing users to select seats and make reservations for each leg of the trip.
+
+j) Special needs and accommodations: The software should allow users to indicate special needs or accommodations, such as wheelchair access, priority seating, or dietary preferences for onboard meals.
+
+k) Fare calculation and discounts: The software should calculate the total fare for the selected journey, taking into account various factors such as travel class, discounts, promotions, and loyalty program benefits.
+
+l) Payment processing: The software should securely process payments for reservations, using various payment methods such as credit/debit cards, mobile wallets, or loyalty points.
+
+m) Reservation confirmation and ticket generation: The software should generate reservation confirmations and electronic tickets, which can be emailed to the user or stored within the user's account for easy access.
+
+n) Integration with external systems: The software should integrate with various external systems, such as real-time train schedule updates, weather information, and location-based services for station information and directions.
+
+o) User notifications and alerts: The software should send notifications and alerts to users about important updates related to their reservations, such as train delays, cancellations, or changes in boarding information.
+
+p) Customer support and help: The software should provide access to customer support resources, such as FAQs, troubleshooting guides, and contact information for live support.
+
 ## 3.2 Performance requirements
 Static numerical requirements:
 
@@ -188,8 +215,9 @@ c) Satisfaction: User satisfaction should be at least 85%, as measured by post-b
 
 User interface elements for the ATBS include:
 
-a) Name of item: Train Search 
+Name of item: Train Search 
 
+1.
 b) Description of purpose: Allows users to input travel details, such as origin, destination, and travel dates, to find available trains and later see and select any seat availability.
 
 c) Source of input: User input
@@ -212,6 +240,91 @@ k) Command formats: Not applicable
 
 l) End messages: Confirmation messages after successful ticket booking, and error messages for invalid inputs or unsuccessful transactions.
 
+2.
+a) Name of item: Seat Map
+
+b) Description of purpose: To display a visual representation of the train car layout, allowing users to view and select available seats.
+
+c) Source of input or destination of output: User input for seat selection, output from the seat reservation system.
+
+d) Valid range, accuracy, and/or tolerance: Seat availability must be updated in real-time.
+
+e)Units of measure: Seat numbers and car numbers.
+
+f) Timing: Instantaneous seat selection and availability update.
+
+g) Relationships to other inputs/outputs: Connected to user-selected travel date, time, and train.
+
+h) Screen formats/organization: Interactive seat map with color-coded seat status (available, occupied, reserved).
+
+3.
+a) Name of item: User Account Management
+
+b) Description of purpose: To allow users to register, log in, and manage their account details.
+
+c) Source of input or destination of output: User input for account details and preferences.
+
+d) Valid range, accuracy, and/or tolerance: Email verification for account creation, password strength requirements.
+
+e) Units of measure: Text input fields for personal information and preferences.
+
+f) Timing: Real-time account creation, log in, and account updates.
+
+g) Relationships to other inputs/outputs: Connected to user authentication, reservation history, and loyalty program.
+
+h) Screen formats/organization: User-friendly account management interface with clear labels and input fields.
+
+4.
+a) Name of item: Multi-leg Journey Planner
+
+b) Description of purpose: To enable users to plan and book multi-leg journeys.
+
+c) Source of input or destination of output: User input for origin, destination, and intermediate stops, output from the train schedule system.
+
+d) Valid range, accuracy, and/or tolerance: Real-time schedule updates and seat availability.
+
+e) Units of measure: Train numbers, station names, travel dates, and times.
+
+f) Timing: Real-time search and planning based on user input.
+
+g) Relationships to other inputs/outputs: Connected to the seat reservation system and train schedule system.
+
+h) Screen formats/organization: Step-by-step planning interface with clear input fields and visual representation of journey legs.
+
+5.
+a) Name of item: Fare Calculation and Discounts
+
+b) Description of purpose: To calculate and display the total fare for the selected journey, considering various factors such as travel class, discounts, promotions, and loyalty program benefits.
+
+c) Source of input or destination of output: User input for travel class and preferences, output from the fare calculation system.
+
+d) Valid range, accuracy, and/or tolerance: Accurate fare calculation based on the latest fares, discounts, and promotions.
+
+e) Units of measure: Currency values.
+
+f) Timing: Real-time fare calculation based on user input.
+
+g) Relationships to other inputs/outputs: Connected to the seat reservation system and loyalty program.
+
+h) Screen formats/organization: Clear fare breakdown with itemized list of charges, discounts, and final total.
+
+6.
+a) Name of item: Payment Processing
+
+b) Description of purpose: To securely process payments for reservations using various payment methods.
+
+c) Source of input or destination of output: User input for payment details, output from the payment processing system.
+
+d) Valid range, accuracy, and/or tolerance: Secure and accurate payment processing with validation and verification.
+
+e) Units of measure: Currency values, card details, and payment method identifiers.
+
+f) Timing: Real-time payment processing and confirmation.
+
+g) Relationships to other inputs/outputs: Connected to the reservation confirmation and ticket generation system.
+
+h) Screen formats/organization: Secure payment input interface with clear fields, labels, and supported payment methods.
+
 ## 3.5 Logical database requirements
 
 The ATBS database should store:
@@ -232,11 +345,42 @@ f) Data retention requirements: Retain booking data for a defined period (e.g., 
 
 Design constraints for the ATBS include:
 
-a) Compliance with applicable data protection and privacy regulations
+a) Compliance with applicable data protection and privacy regulations:
 
-b) Compatibility with commonly used web browsers and devices
+The software must be designed to comply with data protection and privacy regulations such as the General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA). This involves:
 
-c) Accessibility requirements for users with disabilities
+Obtaining user consent: The system must request and obtain explicit consent from users before collecting, processing, or storing their personal data.
+Data minimization: The software should only collect the minimum amount of personal data necessary to fulfill its purpose.
+Right to access, rectification, and deletion: Users should be able to access, modify, and request the deletion of their personal data stored in the system.
+Data protection by design: The software should incorporate data protection principles from the design stage, such as encryption of sensitive data, access controls, and data pseudonymization.
+Data breach notification: In case of a data breach, the software must have mechanisms in place to notify affected users and relevant authorities within the required timeframes.
+
+b) Compatibility with commonly used web browsers and devices:
+
+The software must be compatible with a wide range of web browsers and devices to ensure a consistent and user-friendly experience for all users. This includes:
+
+Browser compatibility: The software should be tested and optimized for compatibility with popular web browsers such as Google Chrome, Mozilla Firefox, Microsoft Edge, and Apple Safari.
+Device support: The software must have a responsive design that adapts to various screen sizes and resolutions, including desktops, laptops, tablets, and smartphones.
+Progressive enhancement: The software should employ progressive enhancement techniques to ensure that core functionality is available even on older browsers or devices with limited capabilities, while providing an enhanced experience for users with modern browsers and devices.
+Performance optimization: The software must be optimized to load quickly and perform well across different devices and network conditions, including slower connections and older hardware.
+
+c) Accessibility requirements for users with disabilities:
+
+The software must comply with accessibility standards such as the Web Content Accessibility Guidelines (WCAG) and the Americans with Disabilities Act (ADA) to ensure that it is accessible to users with disabilities. This includes:
+
+Keyboard navigation: All interactive elements of the software should be accessible via keyboard-only navigation for users who cannot use a mouse or touch input.
+Screen reader compatibility: The software must be compatible with screen readers, providing meaningful text alternatives for images, buttons, and other non-text content.
+High contrast mode and adjustable text size: The software should support high contrast mode and adjustable text size to accommodate users with visual impairments.
+Descriptive labels and instructions: Form fields, buttons, and other interactive elements should have clear, descriptive labels and instructions to assist users with cognitive disabilities or those using assistive technologies.
+ARIA (Accessible Rich Internet Applications) attributes: The software should make use of ARIA attributes to enhance the accessibility of dynamic content and complex user interface components.
+
+d) Integration with existing Amtrak systems:
+
+The software must be designed to integrate seamlessly with existing Amtrak systems, such as ticketing, scheduling, and customer relationship management (CRM) systems. This may impose constraints on the choice of programming languages, frameworks, or communication protocols to ensure compatibility and smooth data exchange.
+
+e) Scalability and performance:
+
+The software must be designed to scale with increasing user demand and maintain consistent performance levels even during peak times. This may require the use of load balancing, caching, or other optimization techniques to prevent bottlenecks and ensure a fast and responsive user experience.
 
 ## 3.7 Software system attributes
 
